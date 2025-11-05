@@ -1,0 +1,6 @@
+numpy
+gymnasium
+matplotlib
+torch
+stable-baselines3
+tensorboard
